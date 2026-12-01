@@ -1,7 +1,7 @@
 # Hi, I'm John 👋
 
 I implement **safe, auditable AI automation for German SMEs**, in German and English.
-Background: 3 years of enterprise support for Microsoft customers (Windows Server, networking, identity) · CCNA.
+Background: 3 years of enterprise support for Microsoft customers (Windows Server, networking, identity).
 
 ## Projects
 
