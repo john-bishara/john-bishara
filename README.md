@@ -8,9 +8,9 @@ Background: 3 years of enterprise support for Microsoft customers (Windows Serve
 | Project | What it shows |
 |---|---|
 | [AP Exception Desk](https://github.com/john-bishara/p1-ap-exception-desk) | XRechnung/ZUGFeRD validation, PO matching, DATEV EXTF export, human approval |
-| [Guarded Support & Order Agent](https://github.com/john-bishara/p2-support-agent) | Read-only + approval-gated MCP tools, fact-checks, refund caps, injection tests |
-| [DSGVO Knowledge Assistant](https://github.com/john-bishara/p3-knowledge-assistant) | Permission-aware RAG, verified citations, honest abstention, audit log |
+| [Guarded Support & Order Agent](https://github.com/john-bishara/p2-support-agent) | E-mail, web form and WhatsApp; fact-checks, refund caps, sourced knowledge-base answers, attack tests, monitoring |
+| [Inbound Lead & Inbox Automation Agent](https://github.com/john-bishara/p3-lead-automation) | Form, e-mail and WhatsApp leads scored and written to HubSpot/Sheets; retries, dead-letter queue, human review |
 
-Every project: FastAPI + Next.js + Docker, a custom MCP server, a held-out evaluation and an n8n workflow export.
+Every project: FastAPI + Next.js + Docker, a custom MCP server, a held-out evaluation against a no-AI baseline and an n8n workflow export.
 
 **Work with me:** fixed-price pilots for DACH SMEs · [LinkedIn](https://www.linkedin.com/in/john-bishara-00243a284/)
